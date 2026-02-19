@@ -1,0 +1,31 @@
+{
+  "upload_id": 5,
+  "type": "text",
+  "input_preview": "I love this world, it is beautiful.",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [],
+      "decision": "clean",
+      "severe": false,
+      "duration_ms": 32
+    },
+    {
+      "stage": "ai_moderation",
+      "model_used": "groq/llama-3.1-8b-instant",
+      "decision": "safe",
+      "confidence": 1.0,
+      "reason": "positive sentiment and neutral content",
+      "duration_ms": 2344
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "confidence": 1.0,
+      "reason": "High-confidence violation detected. groq/llama-3.1-8b-instant \u2192 safe (confidence: 1.00).",
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

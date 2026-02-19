@@ -1,0 +1,59 @@
+{
+  "upload_id": 18,
+  "type": "image",
+  "file": "pexels-esra-afsar-123882149-32382743.jpg",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [],
+      "decision": "clean",
+      "severe": false,
+      "duration_ms": 471
+    },
+    {
+      "stage": "ai_moderation",
+      "models": [
+        {
+          "model": "Falconsai/nsfw_image_detection",
+          "decision": "safe",
+          "confidence": 0.0001,
+          "label": "normal",
+          "duration_ms": 3312
+        },
+        {
+          "model": "yolov8/yolov8n.pt",
+          "decision": "safe",
+          "confidence": 0.0,
+          "detected_classes": [
+            {
+              "class": "person",
+              "confidence": 0.8101
+            },
+            {
+              "class": "cup",
+              "confidence": 0.4304
+            },
+            {
+              "class": "cup",
+              "confidence": 0.3372
+            }
+          ],
+          "dangerous_objects": [],
+          "duration_ms": 647
+        }
+      ],
+      "decision": "safe",
+      "confidence": 0.0001,
+      "duration_ms": 3959
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "approved",
+      "confidence": 0.9999,
+      "reason": "No violations detected",
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

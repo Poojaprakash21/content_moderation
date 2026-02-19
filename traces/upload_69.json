@@ -1,0 +1,41 @@
+{
+  "upload_id": 69,
+  "type": "text",
+  "input_preview": "you are such a bitch",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "db_match",
+          "term": "such",
+          "category": "harassment",
+          "severity": "low"
+        }
+      ],
+      "decision": "flagged",
+      "rule_score": 0.3,
+      "rule_confidence": "low",
+      "severe": false,
+      "duration_ms": 19
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "ai_skipped_reason": "rule_confidence_low"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "review",
+      "decision_source": "rules",
+      "confidence": 0.3,
+      "reasons": [
+        "Rule [harassment]: such"
+      ],
+      "used_ai": false,
+      "rule_flag": true,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

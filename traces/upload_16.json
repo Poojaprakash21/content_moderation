@@ -1,0 +1,83 @@
+{
+  "upload_id": 16,
+  "type": "image",
+  "file": "pexels-reneterp-25755.jpg",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [],
+      "decision": "clean",
+      "severe": false,
+      "duration_ms": 6692
+    },
+    {
+      "stage": "ai_moderation",
+      "models": [
+        {
+          "model": "Falconsai/nsfw_image_detection",
+          "decision": "safe",
+          "confidence": 0.0002,
+          "label": "normal",
+          "duration_ms": 24342
+        },
+        {
+          "model": "yolov8/yolov8n.pt",
+          "decision": "safe",
+          "confidence": 0.0,
+          "detected_classes": [
+            {
+              "class": "person",
+              "confidence": 0.8967
+            },
+            {
+              "class": "person",
+              "confidence": 0.839
+            },
+            {
+              "class": "person",
+              "confidence": 0.8386
+            },
+            {
+              "class": "person",
+              "confidence": 0.8329
+            },
+            {
+              "class": "person",
+              "confidence": 0.8036
+            },
+            {
+              "class": "person",
+              "confidence": 0.71
+            },
+            {
+              "class": "person",
+              "confidence": 0.7072
+            },
+            {
+              "class": "person",
+              "confidence": 0.662
+            },
+            {
+              "class": "motorcycle",
+              "confidence": 0.3285
+            }
+          ],
+          "dangerous_objects": [],
+          "duration_ms": 2836
+        }
+      ],
+      "decision": "safe",
+      "confidence": 0.0002,
+      "duration_ms": 27178
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "approved",
+      "confidence": 0.9998,
+      "reason": "No violations detected",
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

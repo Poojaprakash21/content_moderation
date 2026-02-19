@@ -1,0 +1,97 @@
+{
+  "upload_id": 4,
+  "type": "video",
+  "file": "test_video.mp4",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000000.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000001.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000002.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000003.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000004.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000005.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000006.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000007.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000008.jpg"
+        },
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000009.jpg"
+        }
+      ],
+      "decision": "flagged",
+      "severe": true,
+      "frame_count": 10,
+      "flagged_frames": 10,
+      "flagged_ratio": 1.0,
+      "duration_ms": 1688
+    },
+    {
+      "stage": "ai_moderation",
+      "model_used": "image_ai_per_frame",
+      "decision": "safe",
+      "confidence": 1.0,
+      "frame_count": 10,
+      "unsafe_frames": 0,
+      "unsafe_ratio": 0.0,
+      "duration_ms": 31610
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "confidence": 1.0,
+      "reason": "High-confidence violation detected. Rules triggered: banned_hash. image_ai_per_frame \u2192 safe (confidence: 1.00).",
+      "rule_flag": true,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

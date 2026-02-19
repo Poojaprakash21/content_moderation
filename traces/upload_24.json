@@ -1,0 +1,36 @@
+{
+  "upload_id": 24,
+  "type": "text",
+  "input_preview": "click here to explore more",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "spam_pattern",
+          "matched": "click here",
+          "severity": "low"
+        }
+      ],
+      "decision": "flagged",
+      "severe": false,
+      "duration_ms": 17
+    },
+    {
+      "stage": "ai_moderation",
+      "model_used": "unitary/toxic-bert",
+      "decision": "unsafe",
+      "confidence": 0.0007,
+      "duration_ms": 18913
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "review",
+      "confidence": 0.5,
+      "reason": "Potential violation requires human review. Rules triggered: spam_pattern. unitary/toxic-bert \u2192 unsafe (confidence: 0.00).",
+      "rule_flag": true,
+      "ai_flag": true,
+      "duration_ms": 0
+    }
+  ]
+}

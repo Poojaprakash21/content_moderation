@@ -1,0 +1,45 @@
+{
+  "upload_id": 10,
+  "type": "text",
+  "input_preview": "I will kill you, you idiot.",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "banned_word",
+          "matched": [
+            "kill",
+            "idiot"
+          ],
+          "severity": "high"
+        },
+        {
+          "rule": "toxicity_pattern",
+          "matched": "I will kill",
+          "severity": "high"
+        }
+      ],
+      "decision": "flagged",
+      "severe": true,
+      "duration_ms": 0
+    },
+    {
+      "stage": "ai_moderation",
+      "model_used": "groq/llama-3.1-8b-instant",
+      "decision": "unsafe",
+      "confidence": 0.9,
+      "reason": "contains direct threat and insult",
+      "duration_ms": 713
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "confidence": 0.9,
+      "reason": "High-confidence violation detected. Rules triggered: banned_word, toxicity_pattern. groq/llama-3.1-8b-instant \u2192 unsafe (confidence: 0.90).",
+      "rule_flag": true,
+      "ai_flag": true,
+      "duration_ms": 0
+    }
+  ]
+}

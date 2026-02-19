@@ -1,0 +1,69 @@
+{
+  "upload_id": 30,
+  "type": "image",
+  "file": "jhunelle-francis-sardido-0runo5PxxNI-unsplash.jpg",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [],
+      "decision": "clean",
+      "rule_score": 0.0,
+      "rule_confidence": "low",
+      "severe": false,
+      "duration_ms": 493
+    },
+    {
+      "stage": "ai_moderation",
+      "models": [
+        {
+          "model": "Falconsai/nsfw_image_detection",
+          "decision": "safe",
+          "confidence": 0.0002,
+          "label": "normal",
+          "duration_ms": 17830
+        },
+        {
+          "model": "yolov8/yolov8n.pt",
+          "decision": "safe",
+          "confidence": 0.0,
+          "detected_classes": [
+            {
+              "class": "person",
+              "confidence": 0.9136
+            },
+            {
+              "class": "person",
+              "confidence": 0.8917
+            },
+            {
+              "class": "person",
+              "confidence": 0.5164
+            }
+          ],
+          "dangerous_objects": [],
+          "duration_ms": 891
+        }
+      ],
+      "decision": "safe",
+      "confidence": 0.0002,
+      "unsafe_probability": 0.0002,
+      "nsfw_score": 0.0,
+      "violence_score": 0.0,
+      "weapon_detected": false,
+      "duration_ms": 18721
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "approved",
+      "decision_source": "ai",
+      "confidence": 0.9998,
+      "reasons": [
+        "No violations detected"
+      ],
+      "used_ai": true,
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

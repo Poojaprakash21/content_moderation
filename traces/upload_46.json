@@ -1,0 +1,42 @@
+{
+  "upload_id": 46,
+  "type": "text",
+  "input_preview": "i would kill you some day",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "banned_word",
+          "matched": [
+            "kill"
+          ],
+          "severity": "high"
+        }
+      ],
+      "decision": "flagged",
+      "rule_score": 0.95,
+      "rule_confidence": "high",
+      "severe": true,
+      "duration_ms": 0
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "reason": "Rule confidence high"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "decision_source": "rules",
+      "confidence": 0.95,
+      "reasons": [
+        "Rule: banned_word"
+      ],
+      "used_ai": false,
+      "rule_flag": true,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

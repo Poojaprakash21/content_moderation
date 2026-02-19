@@ -1,0 +1,31 @@
+{
+  "upload_id": 40,
+  "type": "video",
+  "file": "test_video.mp4",
+  "stages": [
+    {
+      "stage": "unknown",
+      "status": "error",
+      "reason": "name 'config' is not defined",
+      "duration_ms": 1054
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "reason": "Rule confidence low"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "approved",
+      "decision_source": "rules",
+      "confidence": 1.0,
+      "reasons": [
+        "No violations detected"
+      ],
+      "used_ai": false,
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

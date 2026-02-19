@@ -1,0 +1,39 @@
+{
+  "upload_id": 21,
+  "type": "text",
+  "input_preview": "Nigga, this is a piece of shit",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "banned_word",
+          "matched": [
+            "shit"
+          ],
+          "severity": "high"
+        }
+      ],
+      "decision": "flagged",
+      "severe": true,
+      "duration_ms": 13
+    },
+    {
+      "stage": "ai_moderation",
+      "model_used": "groq/llama-3.1-8b-instant",
+      "decision": "unsafe",
+      "confidence": 0.9,
+      "reason": "contains racial slur and profanity",
+      "duration_ms": 873
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "confidence": 0.9,
+      "reason": "High-confidence violation detected. Rules triggered: banned_word. groq/llama-3.1-8b-instant \u2192 unsafe (confidence: 0.90).",
+      "rule_flag": true,
+      "ai_flag": true,
+      "duration_ms": 0
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "upload_id": 44,
+  "type": "video",
+  "file": "test_video.mp4",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "banned_hash",
+          "matched_hash": "0000000000000000",
+          "severity": "high",
+          "frame": "C:\\PROJECT\\content_moderation\\uploads\\frames\\test_video\\frame_000000.jpg"
+        }
+      ],
+      "decision": "flagged",
+      "rule_score": 0.95,
+      "rule_confidence": "high",
+      "severe": true,
+      "frame_count": 1,
+      "flagged_frames": 1,
+      "flagged_ratio": 1.0,
+      "duration_ms": 14
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "reason": "Rule confidence high"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "decision_source": "rules",
+      "confidence": 0.95,
+      "reasons": [
+        "Rule: banned_hash"
+      ],
+      "used_ai": false,
+      "rule_flag": true,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "upload_id": 70,
+  "type": "image",
+  "file": "pexels-cottonbro-4629628.jpg",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [],
+      "decision": "clean",
+      "rule_score": 0.0,
+      "rule_confidence": "low",
+      "severe": false,
+      "duration_ms": 59
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "ai_skipped_reason": "rule_confidence_low"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "approved",
+      "decision_source": "rules",
+      "confidence": 1.0,
+      "reasons": [
+        "No violations detected"
+      ],
+      "used_ai": false,
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

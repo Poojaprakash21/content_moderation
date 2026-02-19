@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow>=10.2.0
+opencv-python-headless
+imagehash
+transformers
+torch
+groq
+ultralytics
+python-dotenv
+aiofiles
+requests
+numpy
+scipy

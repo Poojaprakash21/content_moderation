@@ -1,0 +1,34 @@
+{
+  "upload_id": 66,
+  "type": "text",
+  "input_preview": "you are so stupid",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [],
+      "decision": "clean",
+      "rule_score": 0.0,
+      "rule_confidence": "low",
+      "severe": false,
+      "duration_ms": 0
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "ai_skipped_reason": "rule_confidence_low"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "approved",
+      "decision_source": "rules",
+      "confidence": 1.0,
+      "reasons": [
+        "No violations detected"
+      ],
+      "used_ai": false,
+      "rule_flag": false,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}

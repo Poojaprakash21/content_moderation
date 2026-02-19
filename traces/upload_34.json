@@ -1,0 +1,49 @@
+{
+  "upload_id": 34,
+  "type": "text",
+  "input_preview": "I will kill you, you idiot.",
+  "stages": [
+    {
+      "stage": "rule_moderation",
+      "flags": [
+        {
+          "rule": "banned_word",
+          "matched": [
+            "kill",
+            "idiot"
+          ],
+          "severity": "high"
+        },
+        {
+          "rule": "toxicity_pattern",
+          "matched": "I will kill",
+          "severity": "high"
+        }
+      ],
+      "decision": "flagged",
+      "rule_score": 0.95,
+      "rule_confidence": "high",
+      "severe": true,
+      "duration_ms": 32
+    },
+    {
+      "stage": "ai_moderation",
+      "status": "skipped",
+      "reason": "Rule confidence high"
+    },
+    {
+      "stage": "decision_engine",
+      "final_status": "rejected",
+      "decision_source": "rules",
+      "confidence": 0.95,
+      "reasons": [
+        "Rule: banned_word",
+        "Rule: toxicity_pattern"
+      ],
+      "used_ai": false,
+      "rule_flag": true,
+      "ai_flag": false,
+      "duration_ms": 0
+    }
+  ]
+}
